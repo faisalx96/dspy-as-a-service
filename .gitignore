@@ -1,0 +1,9 @@
+.env
+__pycache__/
+.cache
+.venv
+venv/
+*.ipynb
+*.csv
+*.jsonl
+/logs

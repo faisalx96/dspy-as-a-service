@@ -1,0 +1,19 @@
+# Backend requirements
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# DSPy and ML
+dspy>=2.0.0
+scikit-learn>=1.3.0
+numpy>=2.0.0
+pandas>=2.0.0
+
+# External services
+openai>=1.0.0
+langfuse>=3.0.0
+sentence-transformers>=2.0.0
+
+# Utilities
+python-dotenv>=1.0.0
